@@ -1,1 +1,1 @@
-This is a new line, this is a change in the local file
+This is a new line, this is a second change in the local file
